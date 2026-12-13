@@ -1,0 +1,213 @@
+{
+  "FinalHFR": 1.7021105684904632,
+  "HyperbolicMinimumStdError": 0.8837508841106534,
+  "HyperbolicReducedChiSquared": 0.0545182426836345,
+  "HyperbolicLeaveOneOutStdError": 1.1357019412932827,
+  "AcceptedStarCountMin": 32,
+  "AcceptedStarCountMax": 217,
+  "HyperbolicFitModelChosen": 3,
+  "Region": null,
+  "HocusFocusStarDetectionOptions": {
+    "PersistToProfile": true,
+    "DebugMode": false,
+    "UseAdvanced": false,
+    "ModelPSF": true,
+    "StarMeasurementNoiseReductionEnabled": false,
+    "PSFFitType": 0,
+    "Simple_NoiseLevel": 0,
+    "Simple_PixelScale": 0,
+    "DetectionBinning": 1,
+    "Simple_FocusRange": 0,
+    "HotpixelFiltering": true,
+    "HotpixelThresholdingEnabled": true,
+    "UseAutoFocusCrop": true,
+    "NoiseReductionRadius": 4,
+    "NoiseClippingMultiplier": 4.0,
+    "ContaminationSensitivity": 5.0,
+    "RejectContaminatedStars": true,
+    "StarClippingMultiplier": 2.0,
+    "StructureLayers": 4,
+    "StarCenterTolerance": 0.3,
+    "StarPeakResponse": 0.75,
+    "MaxDistortion": 0.5,
+    "DefocusAwareGates": false,
+    "DefocusDistortionSizeReference": 30.0,
+    "DefocusDistortionMinFactor": 0.25,
+    "DefocusCenteringToleranceFactor": 2.0,
+    "DefocusAwareDonutDetection": false,
+    "DonutMorphCloseSize": 5,
+    "LocallyAdaptiveBinarization": true,
+    "AdaptiveNoiseBlockSize": 128,
+    "DonutMinAnnularityHoleFraction": 0.15,
+    "DonutMaxStreakEccentricity": 1.0,
+    "DonutSaturationBloomRadius": 0.0,
+    "DefocusAwareStructure": false,
+    "StructureLayerBoost": 0,
+    "BrightnessSensitivity": 10.0,
+    "StarBackgroundBoxExpansion": 3,
+    "MinStarBoundingBoxSize": 5,
+    "MinHFR": 1.2,
+    "StructureDilationSize": 3,
+    "StructureDilationCount": 0,
+    "PixelSampleSize": 1.0,
+    "IntermediateSavePath": "C:\\Users\\nicka\\AppData\\Local\\NINA\\HocusFocusIntermediate",
+    "SaveIntermediateImages": false,
+    "PSFParallelPartitionSize": 100,
+    "PSFResolution": 10,
+    "PSFFitThreshold": 0.9,
+    "UsePSFAbsoluteDeviation": false,
+    "HotpixelThreshold": 0.001,
+    "SaturationThreshold": 0.99,
+    "ExcludeSaturatedStarsFromHFR": true,
+    "MeasurementAverage": 0,
+    "PSFPixelIntegration": false,
+    "HasOptimizedSettings": false,
+    "UseOptimizedSettings": false
+  },
+  "HocusFocusAutoFocusOptions": {
+    "MaxConcurrent": 0,
+    "ValidateHfrImprovement": true,
+    "HFRImprovementThreshold": 0.15,
+    "AutoFocusTimeoutSeconds": 600,
+    "SavePath": "C:\\Users\\nicka\\Documents\\NINA-AF-Images",
+    "Save": false,
+    "KeepFramesForReview": false,
+    "LastSelectedLoadPath": "",
+    "FocuserOffset": 0,
+    "MaxBlindStepsPerDirection": 8,
+    "ReverseInitialDirection": false,
+    "MaxOutlierRejections": 0,
+    "OutlierRejectionConfidence": 0.95,
+    "WeightedHyperbolicFitEnabled": true,
+    "HyperbolicFitModel": 4,
+    "FitRejectionCriterion": 0,
+    "ReducedChiSquaredRejectionThreshold": 5.0
+  },
+  "FocuserOptions": {
+    "Id": "ASCOM.EAF.Focuser",
+    "LastDeviceName": "ZWO Focuser (ASCOM)",
+    "UseFilterWheelOffsets": true,
+    "AutoFocusStepSize": 34,
+    "AutoFocusInitialOffsetSteps": 4,
+    "AutoFocusExposureTime": 3.0,
+    "AutoFocusMethod": 0,
+    "ContrastDetectionMethod": 2,
+    "AutoFocusDisableGuiding": true,
+    "FocuserSettleTime": 1,
+    "AutoFocusTotalNumberOfAttempts": 3,
+    "AutoFocusNumberOfFramesPerPoint": 1,
+    "AutoFocusInnerCropRatio": 1.0,
+    "AutoFocusOuterCropRatio": 1.0,
+    "BacklashIn": 300,
+    "BacklashOut": 0,
+    "AutoFocusBinning": 1,
+    "AutoFocusUseBrightestStars": 0,
+    "AutoFocusCurveFitting": 3,
+    "BacklashCompensationModel": 1,
+    "AutoFocusTimeoutSeconds": 600,
+    "RSquaredThreshold": 0.7
+  },
+  "Version": 2,
+  "Filter": "L",
+  "AutoFocuserName": "Hocus Focus",
+  "StarDetectorName": "Hocus Focus",
+  "Timestamp": "2026-11-28T18:18:28.7425831-06:00",
+  "Temperature": 22.34000015258789,
+  "Method": "STARHFR",
+  "Fitting": "HYPERBOLIC",
+  "InitialFocusPoint": {
+    "Position": 387320.0,
+    "Value": 2.0429819694087334,
+    "Error": 0.0
+  },
+  "CalculatedFocusPoint": {
+    "Position": 387344.89840775053,
+    "Value": 1.6433956509164411,
+    "Error": 0.0
+  },
+  "PreviousFocusPoint": {
+    "Position": 387344.89840775053,
+    "Value": 1.6433956509164411,
+    "Error": 0.0
+  },
+  "MeasurePoints": [
+    {
+      "Position": 387218.0,
+      "Value": 6.229822605551198,
+      "Error": 0.29847058390296416
+    },
+    {
+      "Position": 387252.0,
+      "Value": 4.707117583014348,
+      "Error": 0.29555878717140693
+    },
+    {
+      "Position": 387286.0,
+      "Value": 3.062363829506816,
+      "Error": 0.31218016282296135
+    },
+    {
+      "Position": 387320.0,
+      "Value": 1.9479428042386866,
+      "Error": 0.18065041543654972
+    },
+    {
+      "Position": 387354.0,
+      "Value": 1.702876295010682,
+      "Error": 0.2228486237903253
+    },
+    {
+      "Position": 387388.0,
+      "Value": 1.9780030757181737,
+      "Error": 0.3453824471423453
+    },
+    {
+      "Position": 387422.0,
+      "Value": 2.80445966672423,
+      "Error": 0.59940507400938
+    },
+    {
+      "Position": 387456.0,
+      "Value": 3.8342302424670915,
+      "Error": 0.7292399611555391
+    },
+    {
+      "Position": 387490.0,
+      "Value": 4.735650105548106,
+      "Error": 0.8373645757085716
+    }
+  ],
+  "Intersections": {
+    "TrendLineIntersection": {
+      "Position": 387346.0,
+      "Value": 0.8209977196602267,
+      "Error": 0.0
+    },
+    "HyperbolicMinimum": {
+      "Position": 387344.89840775053,
+      "Value": 1.6433956509164411,
+      "Error": 0.0
+    },
+    "QuadraticMinimum": null,
+    "GaussianMaximum": null
+  },
+  "Fittings": {
+    "Quadratic": "",
+    "Hyperbolic": "y = σ((387344.9 - x)/8.5) * 2.569/48.508 * √((x - 387344.9)² + 48.508²) + (1 - σ((387344.9 - x)/8.5)) * 2.569/73.45 * √((x - 387344.9)² + 73.45²) + -0.925",
+    "Gaussian": "",
+    "LeftTrend": "y = -0.041683859456153764 * x + 16146.883267191202",
+    "RightTrend": "y = 0.026990387263169803 * x + -10453.788510948474"
+  },
+  "RSquares": {
+    "Quadratic": "NaN",
+    "Hyperbolic": 0.9988527423038955,
+    "LeftTrend": 0.9953841848656844,
+    "RightTrend": 0.9983440381048615
+  },
+  "BacklashCompensation": {
+    "BacklashCompensationModel": "OVERSHOOT",
+    "BacklashIN": 300,
+    "BacklashOUT": 0
+  },
+  "Duration": "00:02:30.1838996"
+}
